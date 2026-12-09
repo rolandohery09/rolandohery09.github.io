@@ -256,7 +256,7 @@ div.corps2{
     }
 }
 
-@media(max-width: 440px){
+@media(max-width: 480px){
     header.en_tete{
         display: flex;
         flex-direction: column;
