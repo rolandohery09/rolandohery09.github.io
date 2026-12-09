@@ -137,6 +137,40 @@ div.corps2{
     color: #0F172A;
 }
 
+ul.langues-segments{
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 0 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+ul.langues-segments li{
+    display: flex;
+    align-items: center;
+    margin-left: 10px;
+    gap: 10px;
+    font-size: 0.92rem;
+}
+
+span.segments{
+    display: inline-flex;
+    gap: 3px;
+}
+
+span.segments i{
+    display: inline-block;
+    width: 12px;
+    height: 7px;
+    border-radius: 2px;
+    background: rgba(255, 255, 255, 0.25);
+}
+
+span.segments i.on{
+    background: #fbbf24;
+}
+
 /* Sur tablette */
 @media(max-width: 1024px){
     header.en_tete{
