@@ -184,22 +184,23 @@ div.corps2{
 
 /* Petite Tablette / Grand Mobile (768px)*/
 
-@media(max-width: 738px){
-    .en_tete{
+@media(max-width: 768px){
+    header.en_tete{
+        display: flex;
         flex-direction: column;
         align-items: center;
         text-align: center;
-        padding: 18px 14px;
-        gap: 14px;
+        margin: 0 10px 0 10px;
+        gap: 10px;
     }
 
     #image{
-        margin: 0 auto;
+        margin-left: 60px;
     }
 
     #image img{
-        width: 120px;
-        height: 120px;
+        width: 30%;
+        height: 30%;
     }
 
     .partie2,#information{
@@ -222,12 +223,13 @@ div.corps2{
     }
 
     section.corps{
+        display: flex;
         flex-direction: column;
         padding: 12px;
-        gap: 18px;
+        gap: 10px;
     }
 
-    .corps1,.corps2{
+    div.corps1{
         width: 100%;
         flex: none;
         margin-left: 0;
@@ -235,11 +237,66 @@ div.corps2{
         padding: 14px;
     }
 
+    div.corps2{
+        width: 100%;
+        flex: none;
+        margin-left: 0;
+        margin-right: 0;
+        padding: 14px;
+        border: 2px solid #3B82F6;
+        background-color: #1E293B;
+        color: #FFFFFF;
+    }
     .corps1 ul,.corps2 ul{
         padding-left: 20px;
     }
 
     .corps1 li,.corps2 li{
         overflow-wrap: break-word;
+    }
+}
+
+@media(max-width: 440px){
+    header.en_tete{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        margin: 0 10px 0 10px;
+    }
+
+    div.partie2{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 0;
+    }
+
+    #information {
+        display: flex;
+        flex-direction: column !important;
+    }
+
+    #information h1{
+        margin-left: 20px;
+    }
+
+    #image{
+        margin-left: 60px;
+    }
+
+    #image img{
+        width: 60%;
+        height: 60%;
+    }
+
+    p.mots{
+        padding: 0;
+        margin: 0;
+    }
+
+    #info li {
+        margin-right: 50px;
     }
 }
